@@ -7,7 +7,7 @@ A complete, production-structured regression project that predicts secondary sch
 
 Try the deployed application here:
 
-[Student Performance Prediction – Live App](https://student-performance-prediction-zdszr5pmn as9t2ngclt7jt.streamlit.app)
+[Student Performance Prediction – Live App](https://student-performance-prediction-zdszr5pmnas9t2ngclt7jt.streamlit.app/)
 
 ## Project Upgrade Summary
 

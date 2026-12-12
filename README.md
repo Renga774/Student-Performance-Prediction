@@ -3,6 +3,11 @@
 A complete, production-structured regression project that predicts secondary school students' final Mathematics grade (**`G3`**, scale `0–20`) using the real-world **UCI Student Performance** dataset (`student-mat.csv`).
 
 ---
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+[Student Performance Prediction – Live App](https://student-performance-prediction-zdszr5pmn...streamlit.app/)
 
 ## Project Upgrade Summary
 

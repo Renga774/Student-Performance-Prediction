@@ -1,0 +1,249 @@
+{
+  "project": "Student Performance Prediction",
+  "dataset": "UCI Student Performance (student-mat.csv)",
+  "dataset_doi": "10.24432/C5TG7T",
+  "rows_after_cleaning": 395,
+  "train_rows": 316,
+  "test_rows": 79,
+  "raw_features": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "G1",
+    "G2"
+  ],
+  "engineered_features": [
+    "prev_grade_avg",
+    "grade_trend",
+    "parent_edu_avg",
+    "total_alc"
+  ],
+  "model_input_columns": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "G1",
+    "G2",
+    "prev_grade_avg",
+    "grade_trend",
+    "parent_edu_avg",
+    "total_alc"
+  ],
+  "target": "G3",
+  "target_scale": [
+    0,
+    20
+  ],
+  "best_model_name": "Tuned Random Forest (RandomizedSearchCV)",
+  "best_model_metrics": {
+    "Model": "Tuned Random Forest (RandomizedSearchCV)",
+    "Train_R2": 0.9797994656332255,
+    "CV_R2_Mean": 0.8846433945657463,
+    "CV_R2_Std": 0.035242590509453456,
+    "CV_RMSE_Mean": 1.5245550457649195,
+    "Test_R2": 0.8274610441905004,
+    "Test_RMSE": 1.8809357895623506,
+    "Test_MSE": 3.5379194444565436,
+    "Test_MAE": 1.13047857213215,
+    "Overfit_Gap_R2": 0.15233842144272514
+  },
+  "tuning_best_params": {
+    "Tuned Gradient Boosting (GridSearchCV)": {
+      "learning_rate": 0.04,
+      "max_depth": 3,
+      "min_samples_leaf": 3,
+      "n_estimators": 150
+    },
+    "Tuned Random Forest (RandomizedSearchCV)": {
+      "n_estimators": 250,
+      "min_samples_split": 4,
+      "min_samples_leaf": 1,
+      "max_features": 0.7,
+      "max_depth": 10
+    }
+  },
+  "early_warning_comparison": [
+    {
+      "Scenario": "Mid-Term (With G1 & G2)",
+      "CV_R2_Mean": 0.8846433945657463,
+      "Test_R2": 0.8274610441905004,
+      "Test_RMSE": 1.8809357895623506,
+      "Test_MAE": 1.13047857213215
+    },
+    {
+      "Scenario": "Early-Warning (No G1/G2)",
+      "CV_R2_Mean": 0.19695812280001823,
+      "Test_R2": 0.2689783096867291,
+      "Test_RMSE": 3.8716449106103648,
+      "Test_MAE": 3.0822617541727944
+    }
+  ],
+  "default_values": {
+    "school": "GP",
+    "sex": "F",
+    "age": 17.0,
+    "address": "U",
+    "famsize": "GT3",
+    "Pstatus": "T",
+    "Medu": 3.0,
+    "Fedu": 2.0,
+    "Mjob": "other",
+    "Fjob": "other",
+    "reason": "course",
+    "guardian": "mother",
+    "traveltime": 1.0,
+    "studytime": 2.0,
+    "failures": 0.0,
+    "schoolsup": "no",
+    "famsup": "yes",
+    "paid": "no",
+    "activities": "yes",
+    "nursery": "yes",
+    "higher": "yes",
+    "internet": "yes",
+    "romantic": "no",
+    "famrel": 4.0,
+    "freetime": 3.0,
+    "goout": 3.0,
+    "Dalc": 1.0,
+    "Walc": 2.0,
+    "health": 4.0,
+    "absences": 4.0,
+    "G1": 11.0,
+    "G2": 11.0
+  },
+  "categorical_choices": {
+    "school": [
+      "GP",
+      "MS"
+    ],
+    "sex": [
+      "F",
+      "M"
+    ],
+    "address": [
+      "R",
+      "U"
+    ],
+    "famsize": [
+      "GT3",
+      "LE3"
+    ],
+    "Pstatus": [
+      "A",
+      "T"
+    ],
+    "Mjob": [
+      "at_home",
+      "health",
+      "other",
+      "services",
+      "teacher"
+    ],
+    "Fjob": [
+      "at_home",
+      "health",
+      "other",
+      "services",
+      "teacher"
+    ],
+    "reason": [
+      "course",
+      "home",
+      "other",
+      "reputation"
+    ],
+    "guardian": [
+      "father",
+      "mother",
+      "other"
+    ],
+    "schoolsup": [
+      "no",
+      "yes"
+    ],
+    "famsup": [
+      "no",
+      "yes"
+    ],
+    "paid": [
+      "no",
+      "yes"
+    ],
+    "activities": [
+      "no",
+      "yes"
+    ],
+    "nursery": [
+      "no",
+      "yes"
+    ],
+    "higher": [
+      "no",
+      "yes"
+    ],
+    "internet": [
+      "no",
+      "yes"
+    ],
+    "romantic": [
+      "no",
+      "yes"
+    ]
+  },
+  "trained_at_utc": "2026-12-12T18:49:35.702537+00:00"
+}
